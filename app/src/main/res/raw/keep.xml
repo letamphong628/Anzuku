@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@font/google_sans_*,@font/product_sans_*,@font/jetbrains_mono_*,@font/cascadia_code_*,@font/roboto_mono_*" />

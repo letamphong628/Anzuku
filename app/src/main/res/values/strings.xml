@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Anzuku</string>
+
+    <!-- Bottom Navigation Short Labels (1-line safe) -->
+    <string name="nav_shizuku">Shizuku</string>
+    <string name="nav_debloat">Debloat</string>
+    <string name="nav_kernelsu">KernelSU</string>
+    <string name="nav_optimize">Optimize</string>
+    <string name="nav_advanced">Advanced</string>
+    <string name="nav_terminal">Terminal</string>
+
+    <!-- Full Tab Titles -->
+    <string name="title_shizuku">Shizuku</string>
+    <string name="title_debloat">Debloat Apps</string>
+    <string name="title_kernelsu">KernelSU</string>
+    <string name="title_optimize">Optimize</string>
+    <string name="title_advanced">Advanced Settings</string>
+    <string name="title_terminal">Terminal</string>
+
+    <!-- Top Bar & Accessibility -->
+    <string name="cd_app_logo">Anzuku logo</string>
+    <string name="cd_toggle_language">Switch language</string>
+    <string name="cd_theme_settings">Appearance settings</string>
+    <string name="lang_short_en">EN</string>
+    <string name="lang_short_vi">VN</string>
+
+    <!-- Privilege Badges -->
+    <string name="privilege_root">Root</string>
+    <string name="privilege_temp_root">Temp Root</string>
+    <string name="privilege_shizuku">Shizuku</string>
+    <string name="privilege_none">None</string>
+    <string name="privilege_checking">Checking…</string>
+
+    <!-- Theme Picker Sheet -->
+    <string name="theme_sheet_title">Appearance</string>
+    <string name="theme_sheet_subtitle">Customize Anzuku Material You theme and surface mode</string>
+    <string name="theme_mode_label">Theme mode</string>
+    <string name="theme_mode_system">System</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="theme_mode_dark">Dark</string>
+    <string name="theme_mode_amoled">AMOLED</string>
+    <string name="theme_dynamic_color_title">Dynamic Color (Material You)</string>
+    <string name="theme_dynamic_color_desc">Adapt accent colors from your wallpaper on Android 12+</string>
+    <string name="theme_dynamic_color_unavailable">Available on Android 12 and above</string>
+    <string name="action_close">Close</string>
+
+    <!-- Tab 1: Shizuku -->
+    <string name="shizuku_status_running_root">Shizuku is running (Root)</string>
+    <string name="shizuku_status_running_adb">Shizuku is running (ADB)</string>
+    <string name="shizuku_status_permission_denied">Shizuku permission required</string>
+    <string name="shizuku_status_not_running">Shizuku is not running</string>
+    <string name="shizuku_status_not_installed">Shizuku is not installed</string>
+    <string name="shizuku_status_pre_v11">Legacy Shizuku (&lt; v11) unsupported</string>
+
+    <string name="shizuku_desc_running_root">Shizuku service is active in Root mode and ready for privileged operations.</string>
+    <string name="shizuku_desc_running_adb">Shizuku service is active via ADB shell (UID 2000) and authorized for Anzuku.</string>
+    <string name="shizuku_desc_permission_denied">Shizuku is running, but Anzuku has not been granted permission yet.</string>
+    <string name="shizuku_desc_not_running">Shizuku is installed on this device, but its background service is currently stopped.</string>
+    <string name="shizuku_desc_not_installed">Install the official Shizuku app to unlock non-root system commands, or use Root/KernelSU.</string>
+    <string name="shizuku_desc_pre_v11">Please update Shizuku to version 11 or newer to work with Anzuku.</string>
+
+    <string name="shizuku_meta_api">API v%1$d</string>
+    <string name="shizuku_meta_uid">UID %1$d</string>
+    <string name="shizuku_meta_bridge_bound">Shell Bridge: Active</string>
+    <string name="shizuku_meta_bridge_idle">Shell Bridge: On-demand</string>
+    <string name="shizuku_meta_selinux">SELinux: %1$s</string>
+
+    <string name="shizuku_action_check">Check Connection</string>
+    <string name="shizuku_action_checking">Checking…</string>
+    <string name="shizuku_action_grant">Request Permission</string>
+    <string name="shizuku_action_open_app">Open Shizuku</string>
+    <string name="shizuku_action_install">Get Shizuku</string>
+    <string name="shizuku_action_open_dev_options">Developer Options</string>
+    <string name="shizuku_action_copy_cmd">Copy command</string>
+
+    <string name="executor_card_title">Unified Command Executor</string>
+    <string name="executor_card_subtitle">Priority order: Root (su) → Shizuku → Normal Shell</string>
+    <string name="executor_backend_root">Root (su)</string>
+    <string name="executor_backend_shizuku">Shizuku</string>
+    <string name="executor_backend_normal">Normal Shell</string>
+    <string name="executor_state_active">Active</string>
+    <string name="executor_state_ready">Standby</string>
+    <string name="executor_state_unavailable">Unavailable</string>
+    <string name="executor_test_button">Test Shell Execution</string>
+    <string name="executor_testing_button">Running…</string>
+    <string name="executor_result_meta">%1$s • Exit %2$d • %3$d ms</string>
+    <string name="executor_result_timeout">Timed out</string>
+    <string name="executor_result_empty">(no output)</string>
+
+    <string name="shizuku_guide_title">Quick Activation Guide</string>
+    <string name="shizuku_guide_tab_wireless">Wireless Debugging</string>
+    <string name="shizuku_guide_tab_adb">PC ADB</string>
+    <string name="shizuku_guide_wireless_step1">Open Developer Options and turn on Wireless Debugging.</string>
+    <string name="shizuku_guide_wireless_step2">Open Shizuku → Start via Wireless debugging → Pairing, then enter the 6-digit pairing code.</string>
+    <string name="shizuku_guide_wireless_step3">Return to Shizuku and tap Start. Anzuku will detect it automatically.</string>
+    <string name="shizuku_guide_adb_step1">Enable USB Debugging in Developer Options and connect your phone to a PC.</string>
+    <string name="shizuku_guide_adb_step2">Accept the RSA debugging authorization prompt on your phone screen.</string>
+    <string name="shizuku_guide_adb_step3">Run the command below from your PC terminal:</string>
+
+    <string name="msg_copied_adb_cmd">ADB command copied to clipboard</string>
+    <string name="msg_shizuku_open_failed">Could not open Shizuku app</string>
+    <string name="msg_browser_open_failed">Could not open download link</string>
+    <string name="msg_dev_options_open_failed">Could not open device settings</string>
+    <string name="msg_shizuku_perm_unavailable">Start Shizuku before requesting permission</string>
+
+    <!-- Tab 2: Debloat Apps -->
+    <string name="debloat_search_hint">Search app name or package…</string>
+    <string name="debloat_clear_search">Clear search</string>
+    <string name="debloat_action_refresh">Refresh list</string>
+    <string name="debloat_action_backup">Export JSON backup</string>
+    <string name="debloat_action_restore_file">Import JSON backup</string>
+    <string name="debloat_filter_all">All</string>
+    <string name="debloat_filter_system">System</string>
+    <string name="debloat_filter_recommended">Recommended</string>
+    <string name="debloat_filter_caution">Caution</string>
+    <string name="debloat_filter_removed">Removed / Disabled</string>
+
+    <string name="debloat_safety_recommended">Safe to remove</string>
+    <string name="debloat_safety_caution">Caution</string>
+    <string name="debloat_safety_expert">Core System</string>
+    <string name="debloat_safety_user">User App</string>
+
+    <string name="debloat_state_disabled">Disabled</string>
+    <string name="debloat_state_uninstalled">Uninstalled</string>
+    <string name="debloat_badge_system">System</string>
+    <string name="debloat_badge_protected">Protected</string>
+
+    <string name="debloat_btn_uninstall">Uninstall</string>
+    <string name="debloat_btn_disable">Disable</string>
+    <string name="debloat_btn_restore">Restore</string>
+
+    <string name="debloat_privilege_warning_title">Shizuku or Root required</string>
+    <string name="debloat_privilege_warning_desc">Connect Shizuku (or Root) in Tab 1 to uninstall, disable, or restore packages.</string>
+    <string name="debloat_empty_list">No applications match your search or filter.</string>
+
+    <string name="debloat_confirm_uninstall_title">Uninstall for current user?</string>
+    <string name="debloat_confirm_disable_title">Disable package?</string>
+    <string name="debloat_confirm_restore_title">Restore package?</string>
+    <string name="debloat_confirm_expert_warning">Warning: This is a core system component. Removing or disabling it may break device stability or cause a bootloop.</string>
+    <string name="debloat_confirm_caution_warning">Review carefully before modifying OEM system packages.</string>
+    <string name="debloat_action_confirm">Confirm</string>
+    <string name="debloat_action_cancel">Cancel</string>
+
+    <string name="debloat_backup_dialog_title">JSON Backup Loaded</string>
+    <string name="debloat_backup_dialog_meta">%1$d packages • %2$s (API %3$d)</string>
+    <string name="debloat_backup_btn_restore_all">Restore All Apps</string>
+    <string name="debloat_backup_btn_reapply">Re-apply Debloat</string>
+    <string name="debloat_msg_backup_exported">Exported %1$d debloated packages to JSON</string>
+    <string name="debloat_msg_backup_empty">No uninstalled or disabled apps to back up yet</string>
+    <string name="debloat_msg_backup_failed">Backup failed: %1$s</string>
+    <string name="debloat_msg_batch_result">Completed: %1$d succeeded, %2$d failed</string>
+    <string name="debloat_msg_action_ok">Updated %1$s</string>
+    <string name="debloat_msg_action_failed">Failed (%1$s): %2$s</string>
+
+    <!-- Tab 3: KernelSU -->
+    <string name="ksu_card_kernel_title">Kernel &amp; Root Info</string>
+    <string name="ksu_label_kernel">Kernel</string>
+    <string name="ksu_label_selinux">SELinux</string>
+    <string name="ksu_label_root">Root Engine</string>
+    <string name="ksu_label_ksud">ksud CLI</string>
+    <string name="ksu_ksud_available">Available</string>
+    <string name="ksu_ksud_missing">Not found</string>
+    <string name="ksu_action_rescan">Re-scan</string>
+    <string name="ksu_toggle_full_uname">Show full uname</string>
+
+    <string name="ksu_tab_modules">Modules</string>
+    <string name="ksu_tab_superuser">Superuser</string>
+    <string name="ksu_action_install_zip">Install Module (.zip)</string>
+    <string name="ksu_installing_zip">Installing module…</string>
+    <string name="ksu_reboot_banner">Module changes detected. Reboot your device to apply them.</string>
+    <string name="ksu_no_ksud_banner">ksud binary not detected — module installation via ksud is unavailable on this root environment.</string>
+    <string name="ksu_no_modules_dir">No /data/adb/modules directory found on this device.</string>
+    <string name="ksu_empty_modules">No KernelSU / Magisk modules installed.</string>
+    <string name="ksu_empty_superuser">No Superuser grant records found on disk.</string>
+
+    <string name="ksu_module_version">v%1$s</string>
+    <string name="ksu_module_author">by %1$s</string>
+    <string name="ksu_module_state_enabled">Enabled</string>
+    <string name="ksu_module_state_disabled">Disabled</string>
+    <string name="ksu_module_state_remove">Remove on reboot</string>
+    <string name="ksu_module_state_update">Updated (reboot)</string>
+    <string name="ksu_module_mark_remove">Mark for removal</string>
+    <string name="ksu_module_undo_remove">Undo removal</string>
+
+    <string name="ksu_superuser_uid">UID %1$d</string>
+    <string name="ksu_install_log_title">Module Installation Result</string>
+    <string name="ksu_msg_module_toggled">Module %1$s updated (reboot to apply)</string>
+    <string name="ksu_msg_action_failed">Action failed: %1$s</string>
+
+    <!-- Tab 4: Optimize -->
+    <string name="opt_hardware_card_title">Device Hardware Profile</string>
+    <string name="opt_label_chipset">Chipset / Platform</string>
+    <string name="opt_label_android">Android</string>
+    <string name="opt_label_abi_cores">Architecture</string>
+    <string name="opt_label_ram">Memory (RAM)</string>
+    <string name="opt_label_storage">Internal Storage</string>
+    <string name="opt_ram_usage_format">%1$s used of %2$s</string>
+    <string name="opt_storage_free_format">%1$s free of %2$s</string>
+    <string name="opt_action_refresh_hw">Refresh</string>
+
+    <string name="opt_profiles_title">Optimization Profiles</string>
+    <string name="opt_profile_recommended_badge">Recommended</string>
+    <string name="opt_reason_flagship">%1$s flagship hardware detected — high RAM supports Performance mode.</string>
+    <string name="opt_reason_low_ram">%1$s with limited RAM — Battery Saver efficiency profile recommended.</string>
+    <string name="opt_reason_balanced">%1$s hardware detected — Balanced profile gives the best daily stability.</string>
+
+    <string name="opt_profile_balanced">Balanced</string>
+    <string name="opt_profile_balanced_desc">Compiles app profiles (speed-profile), trims caches, and clears idle apps.</string>
+    <string name="opt_profile_battery">Battery</string>
+    <string name="opt_profile_battery_desc">Enables app freezer, trims caches, and runs lightweight verify compile.</string>
+    <string name="opt_profile_performance">Performance</string>
+    <string name="opt_profile_performance_desc">Aggressive cache reclamation, background cleanup, and speed-profile ART compile.</string>
+    <string name="opt_btn_apply_profile">Apply Selected Profile</string>
+
+    <string name="opt_quick_actions_title">Quick Maintenance Actions</string>
+    <string name="opt_action_dexopt">ART Compile (speed-profile)</string>
+    <string name="opt_action_dexopt_desc">cmd package compile -m speed-profile -a</string>
+    <string name="opt_action_trim_cache">Trim System Caches</string>
+    <string name="opt_action_trim_cache_desc">pm trim-caches</string>
+    <string name="opt_action_kill_bg">Clear Background Apps</string>
+    <string name="opt_action_kill_bg_desc">am kill-all</string>
+
+    <string name="opt_log_title">Execution Log</string>
+    <string name="opt_log_running">Running optimization task…</string>
+    <string name="opt_log_empty">Run a profile or maintenance action to inspect live output.</string>
+    <string name="opt_btn_stop">Stop</string>
+    <string name="opt_btn_clear_log">Clear</string>
+    <string name="opt_btn_copy_log">Copy log</string>
+    <string name="opt_privilege_notice">Connect Shizuku or Root in Tab 1 to run system-wide compilation and cache trim commands.</string>
+    <string name="opt_confirm_profile_title">Apply %1$s profile?</string>
+    <string name="opt_confirm_dexopt_title">Run full ART compilation?</string>
+    <string name="opt_confirm_dexopt_body">This runs cmd package compile across installed apps and may take 1–3 minutes while warming the device slightly.</string>
+    <string name="opt_msg_log_copied">Optimization log copied to clipboard</string>
+    <string name="opt_msg_task_done">Task completed</string>
+    <string name="opt_msg_task_failed">Task finished with warnings (%1$s)</string>
+
+    <!-- Tab 5: Advanced Settings -->
+    <string name="adv_section_shizuku">Shizuku Tweaks (Non-Root)</string>
+    <string name="adv_section_root">Root Tweaks (Kernel &amp; Sysfs)</string>
+    <string name="adv_btn_reset_all_shizuku">Reset Shizuku Defaults</string>
+    <string name="adv_shizuku_locked_msg">Connect Shizuku or Root in Tab 1 to modify display DPI, animations, refresh rate, and AppOps.</string>
+    <string name="adv_root_locked_title">Root / Temp Root Required</string>
+    <string name="adv_root_locked_msg">This section unlocks automatically when Root or Temp Root is detected. CPU governors, sysprops, and ZRAM require uid=0.</string>
+
+    <string name="adv_dpi_title">Display Density (DPI)</string>
+    <string name="adv_dpi_physical">Physical: %1$d dpi</string>
+    <string name="adv_dpi_override">Override: %1$d dpi</string>
+    <string name="adv_dpi_no_override">Override: Default</string>
+    <string name="adv_dpi_selected">Target: %1$d dpi</string>
+    <string name="adv_btn_apply">Apply</string>
+    <string name="adv_btn_reset">Reset Default</string>
+
+    <string name="adv_anim_title">Animation Scales</string>
+    <string name="adv_anim_window">Window scale</string>
+    <string name="adv_anim_transition">Transition scale</string>
+    <string name="adv_anim_animator">Animator duration</string>
+    <string name="adv_anim_presets">Quick presets</string>
+
+    <string name="adv_refresh_title">Refresh Rate</string>
+    <string name="adv_refresh_current_peak">Peak refresh rate: %1$s</string>
+    <string name="adv_refresh_default">System default</string>
+
+    <string name="adv_appops_title">Hidden Permissions (AppOps)</string>
+    <string name="adv_appops_choose_app">Choose Application</string>
+    <string name="adv_appops_no_app">Tap to pick an app and inspect AppOps</string>
+    <string name="adv_appops_picker_title">Select Application</string>
+    <string name="adv_appops_search_hint">Search app name or package…</string>
+    <string name="adv_appops_mode_allow">Allow</string>
+    <string name="adv_appops_mode_ignore">Ignore</string>
+    <string name="adv_appops_mode_default">Default</string>
+
+    <string name="adv_cpu_title">CPU Frequency Governors</string>
+    <string name="adv_cpu_empty">No readable cpufreq sysfs nodes found on this kernel.</string>
+    <string name="adv_cpu_current">Current: %1$s</string>
+
+    <string name="adv_prop_title">System Properties (getprop / setprop)</string>
+    <string name="adv_prop_key_hint">Property key (e.g. persist.sys.fflag...)</string>
+    <string name="adv_prop_val_hint">Property value</string>
+    <string name="adv_prop_btn_read">Read</string>
+    <string name="adv_prop_ro_notice">Read-only properties (ro.*) are blocked for safety.</string>
+
+    <string name="adv_zram_title">ZRAM &amp; Swappiness</string>
+    <string name="adv_zram_disk">ZRAM Disk: %1$s</string>
+    <string name="adv_zram_algo">Compression: %1$s</string>
+    <string name="adv_zram_swappiness">VM Swappiness: %1$d</string>
+    <string name="adv_zram_unavailable">ZRAM/swappiness sysfs unavailable</string>
+
+    <string name="adv_confirm_title">Confirm System Change</string>
+    <string name="adv_confirm_warning">System tweaks take effect immediately. Verify the command below before applying.</string>
+    <string name="adv_msg_success">Applied successfully</string>
+    <string name="adv_msg_failed">Command failed: %1$s</string>
+
+    <!-- Tab 6: Terminal -->
+    <string name="term_mode_normal">Normal ($)</string>
+    <string name="term_mode_shizuku">Shizuku (ADB)</string>
+    <string name="term_mode_root">Root (#)</string>
+    <string name="term_action_snippets">Quick Snippets</string>
+    <string name="term_action_customize">Customize Terminal</string>
+    <string name="term_action_open_termux">Open Termux</string>
+    <string name="term_action_restart">Restart Session</string>
+
+    <string name="term_extra_esc">ESC</string>
+    <string name="term_extra_tab">TAB</string>
+    <string name="term_extra_ctrl">CTRL</string>
+    <string name="term_extra_alt">ALT</string>
+    <string name="term_extra_clear">Clear</string>
+
+    <string name="term_custom_title">Terminal Appearance</string>
+    <string name="term_custom_theme_label">Color Theme</string>
+    <string name="term_theme_material_you">Material You</string>
+    <string name="term_theme_dracula">Dracula</string>
+    <string name="term_theme_one_dark">One Dark</string>
+    <string name="term_theme_solarized">Solarized</string>
+    <string name="term_theme_amoled">AMOLED Black</string>
+    <string name="term_custom_font_size">Font Size: %1$d sp</string>
+    <string name="term_custom_font_family">Monospace Font</string>
+    <string name="term_font_jetbrains">JetBrains Mono</string>
+    <string name="term_font_cascadia">Cascadia Code</string>
+    <string name="term_font_roboto">Roboto Mono</string>
+    <string name="term_custom_extra_keys_title">Extra Keys Bar</string>
+    <string name="term_custom_extra_keys_desc">Show ESC, TAB, CTRL, ALT, and arrow keys above keyboard</string>
+
+    <string name="term_snippets_title">Quick Snippets</string>
+    <string name="term_snippets_add">Add Snippet</string>
+    <string name="term_snippets_edit">Edit Snippet</string>
+    <string name="term_snippets_reset">Reset Defaults</string>
+    <string name="term_snippets_empty">No quick snippets saved. Tap + to create one.</string>
+    <string name="term_snippet_title_hint">Snippet title (e.g. Check Props)</string>
+    <string name="term_snippet_cmd_hint">Shell command</string>
+    <string name="term_snippet_run">Run</string>
+    <string name="term_snippet_run_termux">Termux</string>
+    <string name="term_snippet_save">Save</string>
+    <string name="term_snippet_delete">Delete</string>
+
+    <string name="term_msg_shizuku_unavailable">Connect and authorize Shizuku in Tab 1 first</string>
+    <string name="term_msg_root_unavailable">Root / Temp Root is not available on this device</string>
+    <string name="term_msg_session_restarted">Terminal session restarted (%1$s)</string>
+    <string name="term_msg_copied_clipboard">Copied selection to clipboard</string>
+    <string name="term_msg_termux_launched">Command sent to Termux</string>
+    <string name="term_msg_termux_not_installed">Termux app is not installed</string>
+    <string name="term_msg_termux_permission_denied">Allow external apps in Termux (~/.termux/termux.properties) and grant RUN_COMMAND permission</string>
+    <string name="term_msg_termux_error">Termux error: %1$s</string>
+
+    <!-- ===================== Phase 6: Terms of Service ===================== -->
+    <string name="tos_title">Terms of Service &amp; Disclaimer</string>
+    <string name="tos_subtitle">Please read carefully before using Anzuku R1</string>
+    <string name="tos_meta">Anzuku R1 (r1.2) · Terms version 1 · Effective 14/12/2026</string>
+    <string name="tos_s1_title">1. Acceptance of Terms</string>
+    <string name="tos_s1_body">By tapping \"Agree &amp; Continue\" you confirm that you have read, understood and agree to be bound by these Terms. You must be at least 18 years old, or have the consent of a parent or legal guardian, to use Anzuku. If you do not agree, tap \"Exit\" and uninstall the app.</string>
+    <string name="tos_s2_title">2. Disclaimer of Warranty &amp; Limitation of Liability</string>
+    <string name="tos_s2_body">Anzuku is provided free of charge \"AS IS\" and \"AS AVAILABLE\", without warranty of any kind, express or implied, including merchantability, fitness for a particular purpose and non-infringement.\n\nTo the maximum extent permitted by applicable law, the developer (Lê Tâm Phong) and contributors are NOT liable for any direct, indirect, incidental, special or consequential damage, including but not limited to: data loss, boot loops, soft-bricks, overheating, battery wear, reduced hardware lifespan, voided warranty, loss of manufacturer/carrier support, malfunction of banking or security apps, or any loss arising from the use or inability to use this app.\n\nYou use Anzuku entirely at your own risk and are solely responsible for every command you choose to execute.</string>
+    <string name="tos_s3_title">3. What Anzuku Does</string>
+    <string name="tos_s3_body">Anzuku is a local system toolkit. It provides:\n• Shizuku / Root connection status and a unified command executor (Root → Shizuku → normal shell).\n• Debloat: list installed apps, uninstall for user 0, disable, and restore (reversible), with JSON backup.\n• KernelSU / Root info and module management (only visible when Root is detected).\n• Optimize: read hardware info, compile apps (speed-profile), trim caches, stop background apps.\n• Advanced Settings: DPI, internal screen resolution, animation scales, refresh rate, AppOps, CPU governor, system properties, ZRAM, and Gaming Optimization (Beta).\n• Terminal: a local shell (Normal / Shizuku / Root) based on the open-source Termux terminal emulator.</string>
+    <string name="tos_s4_title">4. What Anzuku Does to Your Device</string>
+    <string name="tos_s4_body">• Anzuku only runs commands when YOU tap a button. Sensitive actions show a confirmation dialog with the exact command, and most offer \"Reset Default\".\n• Changes are made through standard Android tools (pm, cmd, settings, wm, appops, setprop, sysfs) with the privilege you granted (Shizuku/ADB or Root).\n• Anzuku does NOT unlock the bootloader, flash partitions, install root, modify system images, bypass Android security, or modify other apps\' files, memory or anti-cheat systems.\n• Gaming Optimization (Beta) asks the system for maximum performance and may disable thermal-throttling hints: the device can become hotter and drain battery faster. Monitor temperature and use \"Reset Gaming Defaults\" when done.\n• Uninstalling or disabling system packages may break features (calls, camera, updates, OEM services). Back up your list first.\n• Settings changed by Anzuku are NOT reverted automatically when you uninstall the app. Use the Reset buttons before uninstalling.</string>
+    <string name="tos_s5_title">5. Network &amp; Connectivity Scope</string>
+    <string name="tos_s5_body" formatted="false">• Anzuku does NOT request the INTERNET permission and works 100% offline.\n• It does NOT collect, store, transmit, sell or share any personal data. There are no ads, analytics, trackers, telemetry or crash reporters.\n• \"ADB Wireless\" refers to Shizuku running on your own device over local Wireless Debugging; Anzuku does not connect to other devices or remote servers.\n• External links (e.g. GitHub) open in your browser only when you tap them. Backup files are written only to the location you pick via the Android file picker.</string>
+    <string name="tos_s6_title">6. Device Access &amp; Permissions</string>
+    <string name="tos_s6_body">• QUERY_ALL_PACKAGES: to list installed apps for Debloat, AppOps and Optimize.\n• Shizuku API permission / Root (su): requested only when you tap connect, used only for the actions you start.\n• Termux RUN_COMMAND: only used if you choose to send a command to the Termux app.\n• Anzuku does NOT access your contacts, messages, call logs, camera, microphone, location, photos or accounts.</string>
+    <string name="tos_s7_title">7. Third-Party Software &amp; Trademarks</string>
+    <string name="tos_s7_body">Shizuku (RikkaApps), KernelSU, Magisk and Termux are independent projects under their own licenses. Anzuku is not affiliated with, endorsed or sponsored by Google, Samsung, OPPO, Realme, Xiaomi, MediaTek, Qualcomm, Unisoc or any manufacturer. All trademarks belong to their respective owners. Command support varies by device and ROM (ColorOS, Realme UI, One UI, HyperOS...); unsupported commands are skipped.</string>
+    <string name="tos_s8_title">8. Lawful &amp; Responsible Use</string>
+    <string name="tos_s8_body">You agree to use Anzuku only on devices you own or are authorized to manage, and in compliance with all applicable laws in your jurisdiction (including the laws of Vietnam). You must not use Anzuku to gain unauthorized access to systems, circumvent DRM or copy protection, cheat in online games in violation of their terms, or harm others. Because Anzuku does not collect personal data, the developer does not act as a controller or processor of your personal data.</string>
+    <string name="tos_s9_title">9. Warranty, Backup &amp; Recovery</string>
+    <string name="tos_s9_body">System modifications may void your manufacturer warranty or breach carrier terms. Always back up important data. If a removed package causes problems, restore it in Debloat or run: cmd package install-existing &lt;package&gt;. In the worst case, a factory reset may be required, which erases your data.</string>
+    <string name="tos_s10_title">10. Changes, Termination &amp; Contact</string>
+    <string name="tos_s10_body">These Terms may be updated in new versions; you will be asked to accept them again. You may stop using Anzuku at any time by uninstalling it. If any provision is found unenforceable, the remaining provisions remain in effect. Contact: github.com/letamphong628</string>
+    <string name="tos_scroll_hint">Scroll to read all 10 sections</string>
+    <string name="tos_checkbox">I have read and agree to the Terms of Service and Disclaimer, and I accept full responsibility for any changes I make to my device.</string>
+    <string name="tos_btn_agree">Agree &amp; Continue</string>
+    <string name="tos_btn_exit">Exit</string>
+
+    <!-- ===================== Phase 6: Advanced additions ===================== -->
+    <string name="adv_section_app_prefs">App Preferences</string>
+    <string name="adv_pref_language">Language</string>
+    <string name="adv_pref_language_vi">Tiếng Việt</string>
+    <string name="adv_pref_language_en">English</string>
+    <string name="adv_pref_theme">Theme</string>
+    <string name="adv_section_display">Display &amp; FPS (Built-in screen)</string>
+    <string name="adv_res_title">Screen Resolution</string>
+    <string name="adv_res_internal_only">Applies to the built-in display only. External displays are not detected or modified.</string>
+    <string name="adv_res_physical">Physical: %1$s</string>
+    <string name="adv_res_override">Override: %1$s</string>
+    <string name="adv_res_no_override">Override: Default</string>
+    <string name="adv_res_native">Native</string>
+    <string name="adv_res_tip">Lower resolution reduces GPU load and can raise FPS on entry-level chips. DPI is scaled automatically to keep the layout size.</string>
+    <string name="adv_res_unavailable">Could not read the display size</string>
+    <string name="adv_fps_lock_title">Lock refresh rate (min = peak)</string>
+    <string name="adv_fps_lock_desc">Stops the system from dropping to 60Hz during games. Uses more battery.</string>
+    <string name="adv_fps_supported">Supported: %1$s</string>
+
+    <!-- ===================== Phase 6: Gaming Optimization (Beta) ===================== -->
+    <string name="gaming_card_title">Gaming Optimization (Beta)</string>
+    <string name="gaming_card_desc">Unlock full performance for every app via Shizuku (ADB Wireless) or Root</string>
+    <string name="gaming_beta_badge">BETA</string>
+    <string name="gaming_sheet_subtitle">Each action runs real system commands. Unsupported commands are skipped safely on your ROM.</string>
+    <string name="gaming_backend">Executing via: %1$s</string>
+    <string name="gaming_warning">Higher performance means more heat and battery drain. Keep the device ventilated and reset when finished.</string>
+    <string name="gaming_locked">Connect Shizuku (Wireless Debugging) or Root in the Shizuku tab to use Gaming Optimization.</string>
+    <string name="gaming_max_power_title">Max Power for All Apps</string>
+    <string name="gaming_max_power_desc">Fixed performance mode, sustained performance, no thermal throttling hints, no low-power mode</string>
+    <string name="gaming_game_opt_title">Game Optimization</string>
+    <string name="gaming_game_opt_desc">Game mode = performance for installed games, disable game battery saver, keep background processes alive</string>
+    <string name="gaming_fps_title">Boost FPS</string>
+    <string name="gaming_fps_desc">Lock the highest supported refresh rate and shorten animations for faster frame delivery</string>
+    <string name="gaming_hw_title">Hardware Acceleration</string>
+    <string name="gaming_hw_desc">Disable window blurs, use the updatable GPU driver for all apps (if present), enable HWUI CPU-boost hints, remove GPU debug overhead</string>
+    <string name="gaming_ram_title">Free RAM &amp; Clear Bottlenecks</string>
+    <string name="gaming_ram_desc">Kill cached background apps, trim caches and reduce cached-process limits</string>
+    <string name="gaming_reset_title">Reset Gaming Defaults</string>
+    <string name="gaming_reset_desc">Revert every Gaming Optimization change to system defaults</string>
+    <string name="gaming_status_active">On</string>
+    <string name="gaming_status_inactive">Off</string>
+    <string name="gaming_btn_enable">Enable</string>
+    <string name="gaming_btn_run">Run</string>
+    <string name="gaming_log_title">Execution log</string>
+    <string name="gaming_log_empty">No actions executed yet</string>
+    <string name="gaming_summary">%1$d applied · %2$d skipped (unsupported on this ROM)</string>
+
+    <!-- ===================== Phase 6: About ===================== -->
+    <string name="about_section_title">About app</string>
+    <string name="about_app_name">Anzuku R1</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_tagline">Shizuku · Root · Debloat · Gaming · Terminal toolkit</string>
+    <string name="about_developer_label">Developer</string>
+    <string name="about_developer_name">Lê Tâm Phong</string>
+    <string name="about_github_label">GitHub</string>
+    <string name="about_github_url">https://github.com/letamphong628</string>
+    <string name="about_tos">Terms of Service</string>
+    <string name="about_offline" formatted="false">100% offline · No data collection</string>
+    <string name="about_copyright">© 2026 Lê Tâm Phong</string>
+</resources>

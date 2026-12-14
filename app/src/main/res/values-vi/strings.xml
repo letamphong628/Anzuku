@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Anzuku</string>
+
+    <!-- Bottom Navigation Short Labels (1-line safe) -->
+    <string name="nav_shizuku">Shizuku</string>
+    <string name="nav_debloat">Gỡ App</string>
+    <string name="nav_kernelsu">KernelSU</string>
+    <string name="nav_optimize">Tối Ưu</string>
+    <string name="nav_advanced">Nâng Cao</string>
+    <string name="nav_terminal">Terminal</string>
+
+    <!-- Full Tab Titles -->
+    <string name="title_shizuku">Shizuku</string>
+    <string name="title_debloat">Debloat Apps</string>
+    <string name="title_kernelsu">KernelSU</string>
+    <string name="title_optimize">Tối Ưu Hóa</string>
+    <string name="title_advanced">Cài Đặt Nâng Cao</string>
+    <string name="title_terminal">Terminal</string>
+
+    <!-- Top Bar & Accessibility -->
+    <string name="cd_app_logo">Logo Anzuku</string>
+    <string name="cd_toggle_language">Chuyển đổi ngôn ngữ</string>
+    <string name="cd_theme_settings">Cài đặt giao diện</string>
+    <string name="lang_short_en">EN</string>
+    <string name="lang_short_vi">VN</string>
+
+    <!-- Privilege Badges -->
+    <string name="privilege_root">Root</string>
+    <string name="privilege_temp_root">Temp Root</string>
+    <string name="privilege_shizuku">Shizuku</string>
+    <string name="privilege_none">Không quyền</string>
+    <string name="privilege_checking">Đang kiểm tra…</string>
+
+    <!-- Theme Picker Sheet -->
+    <string name="theme_sheet_title">Giao diện</string>
+    <string name="theme_sheet_subtitle">Tùy chỉnh Material You và chế độ nền của Anzuku</string>
+    <string name="theme_mode_label">Chế độ nền</string>
+    <string name="theme_mode_system">Hệ thống</string>
+    <string name="theme_mode_light">Sáng</string>
+    <string name="theme_mode_dark">Tối</string>
+    <string name="theme_mode_amoled">AMOLED</string>
+    <string name="theme_dynamic_color_title">Màu động (Material You)</string>
+    <string name="theme_dynamic_color_desc">Đồng bộ bảng màu theo hình nền trên Android 12+</string>
+    <string name="theme_dynamic_color_unavailable">Chỉ khả dụng từ Android 12 trở lên</string>
+    <string name="action_close">Đóng</string>
+
+    <!-- Tab 1: Shizuku -->
+    <string name="shizuku_status_running_root">Shizuku đang chạy (Root)</string>
+    <string name="shizuku_status_running_adb">Shizuku đang chạy (ADB)</string>
+    <string name="shizuku_status_permission_denied">Chưa cấp quyền cho Anzuku</string>
+    <string name="shizuku_status_not_running">Shizuku chưa chạy</string>
+    <string name="shizuku_status_not_installed">Chưa cài đặt Shizuku</string>
+    <string name="shizuku_status_pre_v11">Shizuku quá cũ (&lt; v11)</string>
+
+    <string name="shizuku_desc_running_root">Dịch vụ Shizuku đang hoạt động với quyền Root và sẵn sàng chạy tác vụ hệ thống.</string>
+    <string name="shizuku_desc_running_adb">Dịch vụ Shizuku đang hoạt động qua ADB shell (UID 2000) và đã cấp quyền cho Anzuku.</string>
+    <string name="shizuku_desc_permission_denied">Shizuku đã khởi chạy nhưng Anzuku chưa được cấp quyền truy cập.</string>
+    <string name="shizuku_desc_not_running">Thiết bị đã cài Shizuku nhưng dịch vụ nền hiện chưa được kích hoạt.</string>
+    <string name="shizuku_desc_not_installed">Cài đặt Shizuku chính chủ để chạy lệnh hệ thống không cần Root, hoặc dùng Root/KernelSU.</string>
+    <string name="shizuku_desc_pre_v11">Vui lòng cập nhật Shizuku lên phiên bản v11 trở lên để tương thích với Anzuku.</string>
+
+    <string name="shizuku_meta_api">API v%1$d</string>
+    <string name="shizuku_meta_uid">UID %1$d</string>
+    <string name="shizuku_meta_bridge_bound">Cầu Shell: Đã kết nối</string>
+    <string name="shizuku_meta_bridge_idle">Cầu Shell: Tự động</string>
+    <string name="shizuku_meta_selinux">SELinux: %1$s</string>
+
+    <string name="shizuku_action_check">Kiểm tra kết nối</string>
+    <string name="shizuku_action_checking">Đang kiểm tra…</string>
+    <string name="shizuku_action_grant">Xin cấp quyền</string>
+    <string name="shizuku_action_open_app">Mở Shizuku</string>
+    <string name="shizuku_action_install">Tải Shizuku</string>
+    <string name="shizuku_action_open_dev_options">Tùy chọn nhà phát triển</string>
+    <string name="shizuku_action_copy_cmd">Sao chép lệnh</string>
+
+    <string name="executor_card_title">Bộ thực thi lệnh thống nhất</string>
+    <string name="executor_card_subtitle">Thứ tự ưu tiên: Root (su) → Shizuku → Normal Shell</string>
+    <string name="executor_backend_root">Root (su)</string>
+    <string name="executor_backend_shizuku">Shizuku</string>
+    <string name="executor_backend_normal">Shell thường</string>
+    <string name="executor_state_active">Đang dùng</string>
+    <string name="executor_state_ready">Sẵn sàng</string>
+    <string name="executor_state_unavailable">Chưa có</string>
+    <string name="executor_test_button">Chạy thử lệnh hệ thống</string>
+    <string name="executor_testing_button">Đang chạy…</string>
+    <string name="executor_result_meta">%1$s • Exit %2$d • %3$d ms</string>
+    <string name="executor_result_timeout">Quá thời gian</string>
+    <string name="executor_result_empty">(không có kết quả xuất)</string>
+
+    <string name="shizuku_guide_title">Hướng dẫn kích hoạt nhanh</string>
+    <string name="shizuku_guide_tab_wireless">Gỡ lỗi không dây</string>
+    <string name="shizuku_guide_tab_adb">Máy tính ADB</string>
+    <string name="shizuku_guide_wireless_step1">Mở Tùy chọn nhà phát triển và bật Gỡ lỗi không dây (Wireless Debugging).</string>
+    <string name="shizuku_guide_wireless_step2">Mở Shizuku → Khởi động qua Gỡ lỗi không dây → Ghép nối và nhập mã 6 số trên thông báo.</string>
+    <string name="shizuku_guide_wireless_step3">Quay lại Shizuku và bấm Bắt đầu (Start). Anzuku sẽ tự nhận diện kết nối.</string>
+    <string name="shizuku_guide_adb_step1">Bật Gỡ lỗi USB trong Tùy chọn nhà phát triển rồi cắm cáp kết nối máy tính.</string>
+    <string name="shizuku_guide_adb_step2">Nhấn Cho phép trên hộp thoại xác nhận khóa RSA trên màn hình điện thoại.</string>
+    <string name="shizuku_guide_adb_step3">Chạy dòng lệnh dưới đây trong Terminal / CMD trên máy tính:</string>
+
+    <string name="msg_copied_adb_cmd">Đã sao chép lệnh ADB vào bộ nhớ tạm</string>
+    <string name="msg_shizuku_open_failed">Không thể mở ứng dụng Shizuku</string>
+    <string name="msg_browser_open_failed">Không thể mở liên kết tải Shizuku</string>
+    <string name="msg_dev_options_open_failed">Không thể mở cài đặt thiết bị</string>
+    <string name="msg_shizuku_perm_unavailable">Hãy khởi chạy Shizuku trước khi xin quyền</string>
+
+    <!-- Tab 2: Debloat Apps -->
+    <string name="debloat_search_hint">Tìm tên ứng dụng hoặc package…</string>
+    <string name="debloat_clear_search">Xóa tìm kiếm</string>
+    <string name="debloat_action_refresh">Làm mới danh sách</string>
+    <string name="debloat_action_backup">Sao lưu JSON</string>
+    <string name="debloat_action_restore_file">Nhập file JSON</string>
+    <string name="debloat_filter_all">Tất cả</string>
+    <string name="debloat_filter_system">Hệ thống</string>
+    <string name="debloat_filter_recommended">An toàn để gỡ</string>
+    <string name="debloat_filter_caution">Cẩn thận</string>
+    <string name="debloat_filter_removed">Đã gỡ/Vô hiệu hóa</string>
+
+    <string name="debloat_safety_recommended">An toàn để gỡ</string>
+    <string name="debloat_safety_caution">Cẩn thận</string>
+    <string name="debloat_safety_expert">Hệ thống lõi</string>
+    <string name="debloat_safety_user">App người dùng</string>
+
+    <string name="debloat_state_disabled">Đã vô hiệu hóa</string>
+    <string name="debloat_state_uninstalled">Đã gỡ (User 0)</string>
+    <string name="debloat_badge_system">Hệ thống</string>
+    <string name="debloat_badge_protected">Được bảo vệ</string>
+
+    <string name="debloat_btn_uninstall">Gỡ bỏ</string>
+    <string name="debloat_btn_disable">Vô hiệu hóa</string>
+    <string name="debloat_btn_restore">Khôi phục</string>
+
+    <string name="debloat_privilege_warning_title">Cần quyền Shizuku hoặc Root</string>
+    <string name="debloat_privilege_warning_desc">Hãy kết nối Shizuku (hoặc Root) ở Tab 1 để gỡ, vô hiệu hóa hoặc khôi phục ứng dụng.</string>
+    <string name="debloat_empty_list">Không có ứng dụng nào khớp với bộ lọc hiện tại.</string>
+
+    <string name="debloat_confirm_uninstall_title">Gỡ ứng dụng cho User hiện tại?</string>
+    <string name="debloat_confirm_disable_title">Vô hiệu hóa ứng dụng?</string>
+    <string name="debloat_confirm_restore_title">Khôi phục ứng dụng?</string>
+    <string name="debloat_confirm_expert_warning">Cảnh báo: Đây là thành phần hệ thống lõi. Việc gỡ hoặc tắt có thể gây lỗi máy hoặc treo logo (bootloop).</string>
+    <string name="debloat_confirm_caution_warning">Hãy kiểm tra kỹ trước khi thay đổi các gói hệ thống của hãng.</string>
+    <string name="debloat_action_confirm">Xác nhận</string>
+    <string name="debloat_action_cancel">Hủy</string>
+
+    <string name="debloat_backup_dialog_title">Đã đọc file sao lưu JSON</string>
+    <string name="debloat_backup_dialog_meta">%1$d gói • %2$s (API %3$d)</string>
+    <string name="debloat_backup_btn_restore_all">Khôi phục toàn bộ</string>
+    <string name="debloat_backup_btn_reapply">Áp dụng lại danh sách gỡ</string>
+    <string name="debloat_msg_backup_exported">Đã xuất %1$d gói đã gỡ/tắt ra file JSON</string>
+    <string name="debloat_msg_backup_empty">Chưa có ứng dụng nào bị gỡ hoặc vô hiệu hóa để sao lưu</string>
+    <string name="debloat_msg_backup_failed">Sao lưu thất bại: %1$s</string>
+    <string name="debloat_msg_batch_result">Hoàn tất: %1$d thành công, %2$d thất bại</string>
+    <string name="debloat_msg_action_ok">Đã cập nhật %1$s</string>
+    <string name="debloat_msg_action_failed">Lỗi (%1$s): %2$s</string>
+
+    <!-- Tab 3: KernelSU -->
+    <string name="ksu_card_kernel_title">Thông tin Kernel &amp; Root</string>
+    <string name="ksu_label_kernel">Kernel</string>
+    <string name="ksu_label_selinux">SELinux</string>
+    <string name="ksu_label_root">Cơ chế Root</string>
+    <string name="ksu_label_ksud">ksud CLI</string>
+    <string name="ksu_ksud_available">Khả dụng</string>
+    <string name="ksu_ksud_missing">Không tìm thấy</string>
+    <string name="ksu_action_rescan">Quét lại</string>
+    <string name="ksu_toggle_full_uname">Xem đầy đủ uname</string>
+
+    <string name="ksu_tab_modules">Module</string>
+    <string name="ksu_tab_superuser">Superuser</string>
+    <string name="ksu_action_install_zip">Cài Module (.zip)</string>
+    <string name="ksu_installing_zip">Đang cài đặt module…</string>
+    <string name="ksu_reboot_banner">Đã có thay đổi module. Khởi động lại máy để áp dụng.</string>
+    <string name="ksu_no_ksud_banner">Không tìm thấy binary ksud — tính năng cài module qua ksud không khả dụng trên môi trường root này.</string>
+    <string name="ksu_no_modules_dir">Không tìm thấy thư mục /data/adb/modules trên thiết bị.</string>
+    <string name="ksu_empty_modules">Chưa cài đặt module KernelSU / Magisk nào.</string>
+    <string name="ksu_empty_superuser">Không đọc được danh sách quyền Superuser từ bộ nhớ.</string>
+
+    <string name="ksu_module_version">v%1$s</string>
+    <string name="ksu_module_author">tác giả %1$s</string>
+    <string name="ksu_module_state_enabled">Đang bật</string>
+    <string name="ksu_module_state_disabled">Đang tắt</string>
+    <string name="ksu_module_state_remove">Sẽ xóa khi khởi động lại</string>
+    <string name="ksu_module_state_update">Đã cập nhật (chờ reboot)</string>
+    <string name="ksu_module_mark_remove">Đánh dấu xóa</string>
+    <string name="ksu_module_undo_remove">Hủy xóa</string>
+
+    <string name="ksu_superuser_uid">UID %1$d</string>
+    <string name="ksu_install_log_title">Kết quả cài đặt Module</string>
+    <string name="ksu_msg_module_toggled">Đã cập nhật %1$s (khởi động lại để áp dụng)</string>
+    <string name="ksu_msg_action_failed">Thao tác thất bại: %1$s</string>
+
+    <!-- Tab 4: Optimize -->
+    <string name="opt_hardware_card_title">Thông số phần cứng thiết bị</string>
+    <string name="opt_label_chipset">Chipset / Nền tảng</string>
+    <string name="opt_label_android">Android</string>
+    <string name="opt_label_abi_cores">Kiến trúc</string>
+    <string name="opt_label_ram">Bộ nhớ (RAM)</string>
+    <string name="opt_label_storage">Bộ nhớ trong</string>
+    <string name="opt_ram_usage_format">Đã dùng %1$s / %2$s</string>
+    <string name="opt_storage_free_format">Trống %1$s / %2$s</string>
+    <string name="opt_action_refresh_hw">Làm mới</string>
+
+    <string name="opt_profiles_title">Chế độ tối ưu đề xuất</string>
+    <string name="opt_profile_recommended_badge">Đề xuất</string>
+    <string name="opt_reason_flagship">Nhận diện máy %1$s cấu hình cao — RAM lớn đáp ứng tốt chế độ Hiệu năng.</string>
+    <string name="opt_reason_low_ram">Thiết bị %1$s có RAM hạn chế — đề xuất chế độ Tiết kiệm pin để giữ ổn định.</string>
+    <string name="opt_reason_balanced">Nhận diện phần cứng %1$s — chế độ Cân bằng tối ưu cho sử dụng hằng ngày.</string>
+
+    <string name="opt_profile_balanced">Cân bằng</string>
+    <string name="opt_profile_balanced_desc">Biên dịch ứng dụng (speed-profile), dọn cache và giải phóng tiến trình nền.</string>
+    <string name="opt_profile_battery">Tiết kiệm pin</string>
+    <string name="opt_profile_battery_desc">Bật đóng băng app nền, dọn cache hệ thống và biên dịch nhẹ (verify).</string>
+    <string name="opt_profile_performance">Hiệu năng</string>
+    <string name="opt_profile_performance_desc">Thu hồi bộ nhớ cache tối đa, dọn app nền và biên dịch ART speed-profile.</string>
+    <string name="opt_btn_apply_profile">Áp dụng chế độ đã chọn</string>
+
+    <string name="opt_quick_actions_title">Tác vụ bảo trì nhanh</string>
+    <string name="opt_action_dexopt">Biên dịch ART (speed-profile)</string>
+    <string name="opt_action_dexopt_desc">cmd package compile -m speed-profile -a</string>
+    <string name="opt_action_trim_cache">Dọn bộ nhớ đệm hệ thống</string>
+    <string name="opt_action_trim_cache_desc">pm trim-caches</string>
+    <string name="opt_action_kill_bg">Dừng ứng dụng chạy ngầm</string>
+    <string name="opt_action_kill_bg_desc">am kill-all</string>
+
+    <string name="opt_log_title">Nhật ký thực thi</string>
+    <string name="opt_log_running">Đang chạy tác vụ tối ưu…</string>
+    <string name="opt_log_empty">Chạy một chế độ hoặc tác vụ nhanh để xem chi tiết nhật ký.</string>
+    <string name="opt_btn_stop">Dừng</string>
+    <string name="opt_btn_clear_log">Xóa log</string>
+    <string name="opt_btn_copy_log">Sao chép log</string>
+    <string name="opt_privilege_notice">Hãy kết nối Shizuku hoặc Root ở Tab 1 để chạy lệnh biên dịch và dọn cache hệ thống.</string>
+    <string name="opt_confirm_profile_title">Áp dụng chế độ %1$s?</string>
+    <string name="opt_confirm_dexopt_title">Chạy biên dịch ART toàn bộ ứng dụng?</string>
+    <string name="opt_confirm_dexopt_body">Lệnh cmd package compile có thể mất 1–3 phút và làm máy ấm nhẹ trong lúc xử lý.</string>
+    <string name="opt_msg_log_copied">Đã sao chép nhật ký vào bộ nhớ tạm</string>
+    <string name="opt_msg_task_done">Hoàn tất tác vụ tối ưu</string>
+    <string name="opt_msg_task_failed">Tác vụ kết thúc kèm cảnh báo (%1$s)</string>
+
+    <!-- Tab 5: Advanced Settings -->
+    <string name="adv_section_shizuku">Khu vực Shizuku (Không cần Root)</string>
+    <string name="adv_section_root">Khu vực Root (Kernel &amp; Sysfs)</string>
+    <string name="adv_btn_reset_all_shizuku">Khôi phục mặc định Shizuku</string>
+    <string name="adv_shizuku_locked_msg">Kết nối Shizuku hoặc Root ở Tab 1 để chỉnh DPI, hiệu ứng, tần số quét và AppOps.</string>
+    <string name="adv_root_locked_title">Yêu cầu quyền Root / Temp Root</string>
+    <string name="adv_root_locked_msg">Khu vực này tự động mở khóa khi phát hiện Root hoặc Temp Root. CPU governor, sysprops và ZRAM cần quyền uid=0.</string>
+
+    <string name="adv_dpi_title">Độ phân giải DPI màn hình</string>
+    <string name="adv_dpi_physical">Mặc định gốc: %1$d dpi</string>
+    <string name="adv_dpi_override">Đang ghi đè: %1$d dpi</string>
+    <string name="adv_dpi_no_override">Đang ghi đè: Mặc định</string>
+    <string name="adv_dpi_selected">Mức chọn: %1$d dpi</string>
+    <string name="adv_btn_apply">Áp dụng</string>
+    <string name="adv_btn_reset">Khôi phục mặc định</string>
+
+    <string name="adv_anim_title">Tỉ lệ hiệu ứng chuyển cảnh</string>
+    <string name="adv_anim_window">Tỉ lệ cửa sổ (Window)</string>
+    <string name="adv_anim_transition">Tỉ lệ chuyển cảnh (Transition)</string>
+    <string name="adv_anim_animator">Thời lượng Animator</string>
+    <string name="adv_anim_presets">Mức nhanh</string>
+
+    <string name="adv_refresh_title">Tần số quét màn hình</string>
+    <string name="adv_refresh_current_peak">Tần số quét tối đa: %1$s</string>
+    <string name="adv_refresh_default">Mặc định hệ thống</string>
+
+    <string name="adv_appops_title">Quyền ẩn ứng dụng (AppOps)</string>
+    <string name="adv_appops_choose_app">Chọn ứng dụng</string>
+    <string name="adv_appops_no_app">Nhấn để chọn ứng dụng cần xem/sửa AppOps</string>
+    <string name="adv_appops_picker_title">Chọn ứng dụng</string>
+    <string name="adv_appops_search_hint">Tìm tên ứng dụng hoặc package…</string>
+    <string name="adv_appops_mode_allow">Cho phép</string>
+    <string name="adv_appops_mode_ignore">Chặn (Ignore)</string>
+    <string name="adv_appops_mode_default">Mặc định</string>
+
+    <string name="adv_cpu_title">Điều chỉnh CPU Governor</string>
+    <string name="adv_cpu_empty">Không tìm thấy đường dẫn cpufreq khả dụng trên kernel này.</string>
+    <string name="adv_cpu_current">Hiện tại: %1$s</string>
+
+    <string name="adv_prop_title">Thuộc tính hệ thống (getprop / setprop)</string>
+    <string name="adv_prop_key_hint">Tên thuộc tính (vd: persist.sys.fflag...)</string>
+    <string name="adv_prop_val_hint">Giá trị thuộc tính</string>
+    <string name="adv_prop_btn_read">Đọc</string>
+    <string name="adv_prop_ro_notice">Các thuộc tính chỉ đọc (ro.*) bị khóa để đảm bảo an toàn.</string>
+
+    <string name="adv_zram_title">ZRAM &amp; Swappiness</string>
+    <string name="adv_zram_disk">Dung lượng ZRAM: %1$s</string>
+    <string name="adv_zram_algo">Thuật toán nén: %1$s</string>
+    <string name="adv_zram_swappiness">VM Swappiness: %1$d</string>
+    <string name="adv_zram_unavailable">Không đọc được thông số ZRAM/swappiness</string>
+
+    <string name="adv_confirm_title">Xác nhận thay đổi hệ thống</string>
+    <string name="adv_confirm_warning">Thay đổi sẽ áp dụng ngay lập tức. Hãy kiểm tra lệnh bên dưới trước khi thực thi.</string>
+    <string name="adv_msg_success">Đã áp dụng thành công</string>
+    <string name="adv_msg_failed">Lệnh thất bại: %1$s</string>
+
+    <!-- Tab 6: Terminal -->
+    <string name="term_mode_normal">Normal ($)</string>
+    <string name="term_mode_shizuku">Shizuku (ADB)</string>
+    <string name="term_mode_root">Root (#)</string>
+    <string name="term_action_snippets">Lệnh nhanh</string>
+    <string name="term_action_customize">Tùy chỉnh Terminal</string>
+    <string name="term_action_open_termux">Mở Termux</string>
+    <string name="term_action_restart">Khởi động lại phiên</string>
+
+    <string name="term_extra_esc">ESC</string>
+    <string name="term_extra_tab">TAB</string>
+    <string name="term_extra_ctrl">CTRL</string>
+    <string name="term_extra_alt">ALT</string>
+    <string name="term_extra_clear">Xóa</string>
+
+    <string name="term_custom_title">Giao diện Terminal</string>
+    <string name="term_custom_theme_label">Bảng màu (Theme)</string>
+    <string name="term_theme_material_you">Material You</string>
+    <string name="term_theme_dracula">Dracula</string>
+    <string name="term_theme_one_dark">One Dark</string>
+    <string name="term_theme_solarized">Solarized</string>
+    <string name="term_theme_amoled">AMOLED Đen</string>
+    <string name="term_custom_font_size">Cỡ chữ: %1$d sp</string>
+    <string name="term_custom_font_family">Font Monospace</string>
+    <string name="term_font_jetbrains">JetBrains Mono</string>
+    <string name="term_font_cascadia">Cascadia Code</string>
+    <string name="term_font_roboto">Roboto Mono</string>
+    <string name="term_custom_extra_keys_title">Thanh phím phụ (Extra Keys)</string>
+    <string name="term_custom_extra_keys_desc">Hiện phím ESC, TAB, CTRL, ALT và mũi tên phía trên bàn phím</string>
+
+    <string name="term_snippets_title">Menu Lệnh Nhanh</string>
+    <string name="term_snippets_add">Thêm lệnh</string>
+    <string name="term_snippets_edit">Sửa lệnh</string>
+    <string name="term_snippets_reset">Khôi phục mặc định</string>
+    <string name="term_snippets_empty">Chưa có lệnh nhanh nào. Nhấn + để thêm mới.</string>
+    <string name="term_snippet_title_hint">Tên gợi nhớ (vd: Kiểm tra Props)</string>
+    <string name="term_snippet_cmd_hint">Câu lệnh Shell</string>
+    <string name="term_snippet_run">Chạy</string>
+    <string name="term_snippet_run_termux">Termux</string>
+    <string name="term_snippet_save">Lưu</string>
+    <string name="term_snippet_delete">Xóa</string>
+
+    <string name="term_msg_shizuku_unavailable">Hãy kết nối và cấp quyền Shizuku ở Tab 1 trước</string>
+    <string name="term_msg_root_unavailable">Thiết bị chưa có quyền Root / Temp Root</string>
+    <string name="term_msg_session_restarted">Đã khởi tạo lại phiên Terminal (%1$s)</string>
+    <string name="term_msg_copied_clipboard">Đã sao chép văn bản chọn vào bộ nhớ tạm</string>
+    <string name="term_msg_termux_launched">Đã gửi lệnh sang Termux</string>
+    <string name="term_msg_termux_not_installed">Chưa cài đặt ứng dụng Termux</string>
+    <string name="term_msg_termux_permission_denied">Hãy bật allow-external-apps=true trong ~/.termux/termux.properties và cấp quyền RUN_COMMAND</string>
+    <string name="term_msg_termux_error">Lỗi Termux: %1$s</string>
+
+    <!-- ===================== Phase 6: Điều Khoản và Dịch Vụ ===================== -->
+    <string name="tos_title">Điều Khoản và Dịch Vụ</string>
+    <string name="tos_subtitle">Vui lòng đọc kỹ trước khi sử dụng Anzuku R1</string>
+    <string name="tos_meta">Anzuku R1 (r1.2) · Phiên bản điều khoản 1 · Hiệu lực từ 14/12/2026</string>
+    <string name="tos_s1_title">1. Chấp nhận điều khoản</string>
+    <string name="tos_s1_body">Khi nhấn \"Đồng ý &amp; Tiếp tục\", bạn xác nhận đã đọc, hiểu và đồng ý bị ràng buộc bởi các Điều khoản này. Bạn phải đủ 18 tuổi, hoặc có sự đồng ý của cha mẹ/người giám hộ hợp pháp, để sử dụng Anzuku. Nếu không đồng ý, hãy nhấn \"Thoát\" và gỡ cài đặt ứng dụng.</string>
+    <string name="tos_s2_title">2. Miễn trừ trách nhiệm &amp; Giới hạn trách nhiệm pháp lý</string>
+    <string name="tos_s2_body">Anzuku được cung cấp miễn phí theo nguyên trạng (\"AS IS\" / \"AS AVAILABLE\"), không kèm bất kỳ bảo đảm nào, dù rõ ràng hay ngụ ý, bao gồm khả năng thương mại, sự phù hợp cho một mục đích cụ thể và việc không vi phạm quyền.\n\nTrong phạm vi tối đa pháp luật hiện hành cho phép, nhà phát triển (Lê Tâm Phong) và những người đóng góp KHÔNG chịu trách nhiệm cho bất kỳ thiệt hại trực tiếp, gián tiếp, ngẫu nhiên, đặc biệt hay hệ quả nào, bao gồm nhưng không giới hạn: mất dữ liệu, treo logo (bootloop), lỗi phần mềm (soft-brick), quá nhiệt, chai pin, giảm tuổi thọ phần cứng, mất bảo hành, mất hỗ trợ từ hãng/nhà mạng, ứng dụng ngân hàng hoặc bảo mật hoạt động sai, hay mọi tổn thất phát sinh từ việc sử dụng hoặc không thể sử dụng ứng dụng.\n\nBạn sử dụng Anzuku hoàn toàn với rủi ro của riêng mình và tự chịu trách nhiệm về mọi lệnh bạn chọn thực thi.</string>
+    <string name="tos_s3_title">3. Anzuku làm gì</string>
+    <string name="tos_s3_body">Anzuku là bộ công cụ hệ thống chạy cục bộ, cung cấp:\n• Trạng thái kết nối Shizuku / Root và bộ thực thi lệnh thống nhất (Root → Shizuku → shell thường).\n• Gỡ App: liệt kê ứng dụng, gỡ cho user 0, vô hiệu hóa và khôi phục (có thể hoàn tác), kèm sao lưu JSON.\n• KernelSU / thông tin Root và quản lý module (chỉ hiện khi phát hiện Root).\n• Tối ưu hóa: đọc thông số phần cứng, biên dịch ứng dụng (speed-profile), dọn bộ nhớ đệm, dừng app chạy ngầm.\n• Cài đặt nâng cao: DPI, độ phân giải màn hình tích hợp, tỷ lệ hiệu ứng, tần số quét, AppOps, CPU governor, system properties, ZRAM và Tối ưu hóa cho Gaming (Beta).\n• Terminal: shell cục bộ (Thường / Shizuku / Root) dựa trên trình giả lập terminal mã nguồn mở Termux.</string>
+    <string name="tos_s4_title">4. Anzuku sẽ làm gì với thiết bị của bạn</string>
+    <string name="tos_s4_body">• Anzuku chỉ chạy lệnh khi CHÍNH BẠN nhấn nút. Các thao tác nhạy cảm đều hiện hộp thoại xác nhận kèm lệnh chính xác, và hầu hết có nút \"Khôi phục mặc định\".\n• Thay đổi được thực hiện qua các công cụ chuẩn của Android (pm, cmd, settings, wm, appops, setprop, sysfs) với quyền bạn đã cấp (Shizuku/ADB hoặc Root).\n• Anzuku KHÔNG mở khóa bootloader, KHÔNG flash phân vùng, KHÔNG cài root, KHÔNG sửa ảnh hệ thống, KHÔNG vượt qua cơ chế bảo mật Android, và KHÔNG can thiệp tệp, bộ nhớ hay hệ thống chống gian lận của ứng dụng khác.\n• Tối ưu hóa cho Gaming (Beta) yêu cầu hệ thống chạy hiệu năng tối đa và có thể tắt tín hiệu giảm xung nhiệt: máy có thể nóng hơn và hao pin nhanh hơn. Hãy theo dõi nhiệt độ và dùng \"Khôi phục mặc định Gaming\" khi chơi xong.\n• Gỡ hoặc vô hiệu hóa gói hệ thống có thể làm hỏng tính năng (gọi điện, camera, cập nhật, dịch vụ của hãng). Hãy sao lưu danh sách trước.\n• Các cài đặt Anzuku đã thay đổi KHÔNG tự hoàn tác khi gỡ ứng dụng. Hãy dùng các nút Khôi phục trước khi gỡ.</string>
+    <string name="tos_s5_title">5. Phạm vi kết nối mạng &amp; thiết bị</string>
+    <string name="tos_s5_body" formatted="false">• Anzuku KHÔNG yêu cầu quyền INTERNET và hoạt động 100% ngoại tuyến.\n• Ứng dụng KHÔNG thu thập, lưu trữ, truyền đi, bán hay chia sẻ bất kỳ dữ liệu cá nhân nào. Không quảng cáo, không phân tích, không theo dõi, không telemetry, không gửi báo cáo lỗi.\n• \"ADB Wireless\" là Shizuku chạy trên chính thiết bị của bạn qua Gỡ lỗi không dây nội bộ; Anzuku không kết nối tới thiết bị khác hay máy chủ từ xa.\n• Liên kết ngoài (ví dụ GitHub) chỉ mở trong trình duyệt khi bạn nhấn vào. Tệp sao lưu chỉ được ghi vào vị trí bạn chọn qua trình chọn tệp của Android.</string>
+    <string name="tos_s6_title">6. Quyền truy cập thiết bị</string>
+    <string name="tos_s6_body">• QUERY_ALL_PACKAGES: để liệt kê ứng dụng cho Gỡ App, AppOps và Tối ưu hóa.\n• Quyền Shizuku API / Root (su): chỉ yêu cầu khi bạn nhấn kết nối và chỉ dùng cho thao tác bạn khởi chạy.\n• Termux RUN_COMMAND: chỉ dùng khi bạn chọn gửi lệnh sang ứng dụng Termux.\n• Anzuku KHÔNG truy cập danh bạ, tin nhắn, nhật ký cuộc gọi, camera, micro, vị trí, ảnh hay tài khoản của bạn.</string>
+    <string name="tos_s7_title">7. Phần mềm bên thứ ba &amp; Nhãn hiệu</string>
+    <string name="tos_s7_body">Shizuku (RikkaApps), KernelSU, Magisk và Termux là các dự án độc lập theo giấy phép riêng. Anzuku không liên kết, không được bảo trợ hay tài trợ bởi Google, Samsung, OPPO, Realme, Xiaomi, MediaTek, Qualcomm, Unisoc hay bất kỳ nhà sản xuất nào. Mọi nhãn hiệu thuộc về chủ sở hữu tương ứng. Mức hỗ trợ lệnh khác nhau theo thiết bị và ROM (ColorOS, Realme UI, One UI, HyperOS...); lệnh không được hỗ trợ sẽ được bỏ qua.</string>
+    <string name="tos_s8_title">8. Sử dụng hợp pháp &amp; có trách nhiệm</string>
+    <string name="tos_s8_body">Bạn đồng ý chỉ sử dụng Anzuku trên thiết bị bạn sở hữu hoặc được phép quản lý, và tuân thủ mọi quy định pháp luật hiện hành nơi bạn sinh sống (bao gồm pháp luật Việt Nam). Bạn không được dùng Anzuku để truy cập trái phép hệ thống, vượt qua DRM hay cơ chế chống sao chép, gian lận trong trò chơi trực tuyến trái với điều khoản của trò chơi, hoặc gây hại cho người khác. Vì Anzuku không thu thập dữ liệu cá nhân, nhà phát triển không đóng vai trò bên kiểm soát hay bên xử lý dữ liệu cá nhân của bạn.</string>
+    <string name="tos_s9_title">9. Bảo hành, sao lưu &amp; khôi phục</string>
+    <string name="tos_s9_body">Can thiệp hệ thống có thể làm mất bảo hành của hãng hoặc vi phạm điều khoản nhà mạng. Hãy luôn sao lưu dữ liệu quan trọng. Nếu gói đã gỡ gây lỗi, hãy khôi phục trong tab Gỡ App hoặc chạy: cmd package install-existing &lt;package&gt;. Trường hợp xấu nhất có thể cần khôi phục cài đặt gốc, thao tác này sẽ xóa dữ liệu.</string>
+    <string name="tos_s10_title">10. Thay đổi, chấm dứt &amp; liên hệ</string>
+    <string name="tos_s10_body">Điều khoản có thể được cập nhật ở phiên bản mới; bạn sẽ được yêu cầu chấp nhận lại. Bạn có thể ngừng sử dụng Anzuku bất kỳ lúc nào bằng cách gỡ cài đặt. Nếu một điều khoản bị xem là không có hiệu lực, các điều khoản còn lại vẫn giữ nguyên hiệu lực. Liên hệ: github.com/letamphong628</string>
+    <string name="tos_scroll_hint">Cuộn để đọc đủ 10 mục</string>
+    <string name="tos_checkbox">Tôi đã đọc và đồng ý với Điều Khoản và Dịch Vụ cùng Miễn trừ trách nhiệm, và tự chịu hoàn toàn trách nhiệm về mọi thay đổi tôi thực hiện trên thiết bị.</string>
+    <string name="tos_btn_agree">Đồng ý &amp; Tiếp tục</string>
+    <string name="tos_btn_exit">Thoát</string>
+
+    <!-- ===================== Phase 6: Bổ sung Nâng cao ===================== -->
+    <string name="adv_section_app_prefs">Tùy chọn ứng dụng</string>
+    <string name="adv_pref_language">Ngôn ngữ</string>
+    <string name="adv_pref_language_vi">Tiếng Việt</string>
+    <string name="adv_pref_language_en">English</string>
+    <string name="adv_pref_theme">Giao diện</string>
+    <string name="adv_section_display">Màn hình &amp; FPS (Màn hình tích hợp)</string>
+    <string name="adv_res_title">Độ phân giải màn hình</string>
+    <string name="adv_res_internal_only">Chỉ áp dụng cho màn hình tích hợp. Không phát hiện và không thay đổi màn hình ngoài.</string>
+    <string name="adv_res_physical">Gốc: %1$s</string>
+    <string name="adv_res_override">Đang ghi đè: %1$s</string>
+    <string name="adv_res_no_override">Ghi đè: Mặc định</string>
+    <string name="adv_res_native">Gốc</string>
+    <string name="adv_res_tip">Giảm độ phân giải giúp giảm tải GPU và có thể tăng FPS trên chip phổ thông. DPI được tự động co giãn để giữ nguyên kích thước bố cục.</string>
+    <string name="adv_res_unavailable">Không đọc được kích thước màn hình</string>
+    <string name="adv_fps_lock_title">Khóa tần số quét (min = peak)</string>
+    <string name="adv_fps_lock_desc">Ngăn hệ thống tụt về 60Hz khi chơi game. Tốn pin hơn.</string>
+    <string name="adv_fps_supported">Hỗ trợ: %1$s</string>
+
+    <!-- ===================== Phase 6: Tối Ưu Hóa cho Gaming (Beta) ===================== -->
+    <string name="gaming_card_title">Tối Ưu Hóa cho Gaming (Beta)</string>
+    <string name="gaming_card_desc">Bung tối đa hiệu năng cho mọi ứng dụng qua Shizuku (ADB Wireless) hoặc Root</string>
+    <string name="gaming_beta_badge">BETA</string>
+    <string name="gaming_sheet_subtitle">Mỗi thao tác chạy lệnh hệ thống thật. Lệnh không hỗ trợ trên ROM của bạn sẽ được bỏ qua an toàn.</string>
+    <string name="gaming_backend">Thực thi qua: %1$s</string>
+    <string name="gaming_warning">Hiệu năng cao hơn đồng nghĩa máy nóng và hao pin hơn. Giữ máy thông thoáng và khôi phục khi chơi xong.</string>
+    <string name="gaming_locked">Kết nối Shizuku (Gỡ lỗi không dây) hoặc Root ở tab Shizuku để dùng Tối Ưu Hóa cho Gaming.</string>
+    <string name="gaming_max_power_title">Bung tối đa hiệu năng mọi App</string>
+    <string name="gaming_max_power_desc">Chế độ hiệu năng cố định, hiệu năng bền vững, bỏ tín hiệu giảm xung nhiệt, tắt tiết kiệm pin</string>
+    <string name="gaming_game_opt_title">Tối ưu hóa Game</string>
+    <string name="gaming_game_opt_desc">Game mode = hiệu năng cho các game đã cài, tắt tiết kiệm pin cho game, giữ tiến trình nền</string>
+    <string name="gaming_fps_title">Nâng cao FPS</string>
+    <string name="gaming_fps_desc">Khóa tần số quét cao nhất được hỗ trợ và rút ngắn hiệu ứng để khung hình phản hồi nhanh hơn</string>
+    <string name="gaming_hw_title">Tăng tốc phần cứng</string>
+    <string name="gaming_hw_desc">Tắt làm mờ cửa sổ, dùng driver GPU cập nhật cho mọi app (nếu có), bật gợi ý tăng xung CPU cho HWUI, bỏ chi phí debug GPU</string>
+    <string name="gaming_ram_title">Giải phóng RAM &amp; giảm nghẽn cổ chai</string>
+    <string name="gaming_ram_desc">Dừng app nền đã cache, dọn bộ nhớ đệm và giảm giới hạn tiến trình cache</string>
+    <string name="gaming_reset_title">Khôi phục mặc định Gaming</string>
+    <string name="gaming_reset_desc">Hoàn tác mọi thay đổi của Tối Ưu Hóa cho Gaming về mặc định hệ thống</string>
+    <string name="gaming_status_active">Đang bật</string>
+    <string name="gaming_status_inactive">Tắt</string>
+    <string name="gaming_btn_enable">Bật</string>
+    <string name="gaming_btn_run">Chạy</string>
+    <string name="gaming_log_title">Nhật ký thực thi</string>
+    <string name="gaming_log_empty">Chưa thực thi thao tác nào</string>
+    <string name="gaming_summary">%1$d đã áp dụng · %2$d bỏ qua (ROM không hỗ trợ)</string>
+
+    <!-- ===================== Phase 6: Giới thiệu ===================== -->
+    <string name="about_section_title">Giới thiệu ứng dụng</string>
+    <string name="about_app_name">Anzuku R1</string>
+    <string name="about_version">Phiên bản %1$s</string>
+    <string name="about_tagline">Bộ công cụ Shizuku · Root · Gỡ App · Gaming · Terminal</string>
+    <string name="about_developer_label">Nhà phát triển</string>
+    <string name="about_developer_name">Lê Tâm Phong</string>
+    <string name="about_github_label">GitHub</string>
+    <string name="about_github_url">https://github.com/letamphong628</string>
+    <string name="about_tos">Điều Khoản và Dịch Vụ</string>
+    <string name="about_offline" formatted="false">100% ngoại tuyến · Không thu thập dữ liệu</string>
+    <string name="about_copyright">© 2026 Lê Tâm Phong</string>
+</resources>
