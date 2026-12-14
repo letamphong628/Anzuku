@@ -1,6 +1,6 @@
 # Anzuku Toolkit
 
-![Android](https://img.shields.io/badge/Android-10%2B%20(API%2029--35)-3DDC84?style=flat&logo=android&logoColor=white)
+![Android](https://img.shields.io/badge/Android-9%2B%20(API%2028--35)-3DDC84?style=flat&logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=flat&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?style=flat&logo=jetpackcompose&logoColor=white)
 ![ABI](https://img.shields.io/badge/ABI-armeabi--v7a%20%7C%20arm64--v8a-orange?style=flat)
