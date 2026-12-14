@@ -58,7 +58,3 @@ Anzuku tích hợp **6 phân hệ** trong một giao diện thống nhất (tự
 * **UI:** Jetpack Compose + Material 3.
 * **Kiến trúc:** Clean Architecture + MVVM (`ui/`, `domain/`, `data/`, `core/shell/`).
 * **Thư viện cốt lõi:** Shizuku API, Termux Terminal Emulator, AndroidX AppCompat & Material 3.
-
-
-# 3. Build file APK Release
-./gradlew assembleRelease
